@@ -1,0 +1,26 @@
+title: Seems legit
+email: rob@robarnold.me
+description: >-
+  This is my blog. There are many like it, but this one is mine.
+baseurl: ""
+url: "https://www.robarnold.me"
+github_username: robarnoldio
+
+markdown: kramdown
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+collections:
+  coffee:
+    output: true
+  airplants:
+    output: true
+    layout: page
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - vendor/
